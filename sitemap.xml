@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://faroreformastorredembarra.es/servicios/reformas-pisos</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -117,12 +117,18 @@
   <!-- Blog Hub -->
   <url>
     <loc>https://faroreformastorredembarra.es/blog/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Blog Posts -->
+  <url>
+    <loc>https://faroreformastorredembarra.es/blog/cuanto-tarda-reforma-torredembarra</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <url>
     <loc>https://faroreformastorredembarra.es/blog/humedad-condensacion-invierno-torredembarra</loc>
     <lastmod>2026-11-15</lastmod>
